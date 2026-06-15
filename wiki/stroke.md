@@ -1,0 +1,2 @@
+# Stroke
+Types: ischemic, hemorrhagic
